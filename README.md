@@ -24,6 +24,7 @@ A curated list of awesome JSON datasets that don't require authentication.
 * [Travel](#travel)
 * [TV Shows](#tv-shows)
 * [Movies](#movies)
+* [Software & SaaS](#software--saas)
 * [Open Source Licenses](#open-source-licenses)
 * [More Awesome Lists](#more-awesome-lists)
 * [Contributing](#contributing)
@@ -258,6 +259,10 @@ A curated list of awesome JSON datasets that don't require authentication.
 * [Showtime](http://showtimes.everyday.in.th/api/v2/)
   * [Current Movies in Thailand](http://showtimes.everyday.in.th/api/v2/movie/)
   * [Movie Theaters in Thailand](http://showtimes.everyday.in.th/api/v2/theater/)
+
+## Software & SaaS
+* [Verified Solo-Buildable Paid Micro-SaaS 2026 (MIT Sample JSON)](https://raw.githubusercontent.com/WooodHead/verified-paid-micro-saas-2026/main/data/sample-30-verified-paid-micro-saas.json)
+* [Paid Chrome Extensions & US Paid iOS Apps 2026 (MIT Sample JSON)](https://raw.githubusercontent.com/WooodHead/paid-chrome-extensions-ios-apps-2026/main/data/sample-30-paid-extensions-ios-apps.json)
 
 ## More Awesome Lists
 * [Awesome](https://github.com/sindresorhus/awesome) *(The OG List)*
